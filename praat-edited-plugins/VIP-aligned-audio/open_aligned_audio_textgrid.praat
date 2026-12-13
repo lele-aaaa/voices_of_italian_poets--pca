@@ -36,10 +36,10 @@ endif
 
 ffmpeg$ = "/usr/local/bin/ffmpeg"
 if fileReadable(ffmpeg$) = 0
-    ffmpeg$ = "/home/uunii/apps/ffmpeg/ffmpeg-9.0.2/ffmpeg"
+    ffmpeg$ = "/apps/ffmpeg/ffmpeg-9.0.2/ffmpeg"
 endif
 if fileReadable(ffmpeg$) = 0
-    exitScript: "FFmpeg was not found in /usr/local/bin or ./apps."
+    exitScript: "FFmpeg was not found in /usr/local/bin or /apps."
 endif
 
 # The TextGrid is authoritative. Neither source file is ever modified.
