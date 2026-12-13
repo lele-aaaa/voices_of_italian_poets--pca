@@ -11,12 +11,12 @@
 
 
 # Script to align audio and textgrid while opening them
-aligning$ = "/home/uunii/.config/praat/plugin_VIP_aligned_audio/open_aligned_audio_textgrid.praat"
+aligning$ = "praat-aligned-plugins/VIP-aligned-audio/open_aligned_audio_textgrid.praat"
 
 # Folders where you store audios, textgrids and analysis tables
-audio_folder$ = "/home/uunii/Desktop/ssst_year_1/phonetical_analysis/thesis/dataset/WAV_MP3_files/"
-textgrid_folder$ ="/home/uunii/Desktop/ssst_year_1/phonetical_analysis/thesis/dataset/TextGrid_files/"
-table_folder$ = "/home/uunii/Desktop/ssst_year_1/phonetical_analysis/thesis/complete_analysis/raw_tables_better/"
+audio_folder$ = "WAV_MP3_files/"
+textgrid_folder$ ="TextGrid_files/"
+table_folder$ = "raw_tables/"
 
 # Record to be analysed and record already analysed
 record_old$ = "anna_mariacarpi_epercheiononesiste_1930_f_milano_lombardia_poet_take01"
