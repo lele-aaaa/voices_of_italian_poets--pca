@@ -1,8 +1,8 @@
-# This work has been moved to a place that is not tied to companies involved in the GENOCIDE OF THE PALESTINIAN PEOPLE
-As if Microsoft as a company and "proprietary software" as a concept weren't horrible enough, Microsoft shares direct responsibility of the **GENOCIDE** of the Palestinian People (**UN Report A/HRC/59/23**: <https://www.ohchr.org/en/documents/country-reports/ahrc5923-economy-occupation-economy-genocide-report-special-rapporteur>), and this is just the tip of the iceberg.
+# This work has been moved to Codeberg
+Working with free and open-source software is, in itself, a political stance.
 
-Having so much AI slop-filled buttons everywhere on this platform bothers me enough: the AI being Microsoft's Copilot makes it immensely worse.
+Such political stance is, by definition, absolutely **incompatible** with a platform owned by Microsoft.
 
-You can find the updated work in a better place that has an ethics: Codeberg at <https://codeberg.org/eeeee_aaaaa/Voices_of_Italian_Poets_PCA>.
+On top of that, I can't allow my work to be hosted by a platform owned by a company that shares direct responsibility in the **genocide** of the Palestinian People (**UN Report A/HRC/59/23**: <https://www.ohchr.org/en/documents/country-reports/ahrc5923-economy-occupation-economy-genocide-report-special-rapporteur>).
 
-Free Palestine.
+You can find the updated work on Codeberg, at <https://codeberg.org/eeeee_aaaaa/Voices_of_Italian_Poets_PCA>.
